@@ -3,6 +3,8 @@
 View the Lucidchart [here](https://www.lucidchart.com/invitations/accept/e42846fe-aab5-4b92-9e6d-d1133b9d29b3)
 [[images/org_chart.png]]
 
+Each of our team members has an individual role in the Puzzle RPG Game. The Project Manager and the Chief Architect will work closely together to manage the project and ensure things are on time.  The UX/UI Designer, Graphics/Animation Designer, and the Designer/Developer will work together to fulfill the expectations of the Project Manager and the Chief Architect and divide up the responsibility of the project.  The QA will test what the designers have and report to the Project Manager and Chief Architect.
+
 Project Manager: Maxwell Clemens
 * Plans team meetings and turns in the weekly reports
 * Keeps track of assignments that are given to other team members and sends out reminders
