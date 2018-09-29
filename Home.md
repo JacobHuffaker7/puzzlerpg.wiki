@@ -33,3 +33,6 @@ That's the basic idea! Obviously the specifics regarding gameplay and developmen
 4. Justin Brunner
 5. Jacob Huffaker
 6. Philip Horton
+
+## Progress Reports
+[Week 1](https://docs.google.com/spreadsheets/d/1gaC7904rmgrFhGPKW4ZOCSnMeawKEAF-_Inh9tU7u1Q/edit?usp=sharing)
