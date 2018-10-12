@@ -39,7 +39,7 @@ That's the basic idea! Obviously the specifics regarding gameplay and developmen
 
 [Gantt Chart](https://docs.google.com/spreadsheets/d/1pMGhmGLkc9F9o9WniKhZNFIavkVOFzkppL0-GCTIz-g/edit?usp=sharing)
 
-[PERT chart](files/PERT.pdf)
+[PERT chart](https://www.lucidchart.com/documents/view/54614ee5-24b0-43cf-ad81-5c8261189ff9)
 
 [Week 1](https://docs.google.com/spreadsheets/d/1gaC7904rmgrFhGPKW4ZOCSnMeawKEAF-_Inh9tU7u1Q/edit?usp=sharing)
 
