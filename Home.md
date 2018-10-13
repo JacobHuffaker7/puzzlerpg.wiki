@@ -41,6 +41,8 @@ That's the basic idea! Obviously the specifics regarding gameplay and developmen
 
 [PERT chart](https://www.lucidchart.com/documents/view/54614ee5-24b0-43cf-ad81-5c8261189ff9)
 
-[Week 1](https://docs.google.com/spreadsheets/d/1gaC7904rmgrFhGPKW4ZOCSnMeawKEAF-_Inh9tU7u1Q/edit?usp=sharing)
+[Week 1 Status Report](https://docs.google.com/spreadsheets/d/1gaC7904rmgrFhGPKW4ZOCSnMeawKEAF-_Inh9tU7u1Q/edit?usp=sharing)
 
-[Week 2](https://docs.google.com/spreadsheets/d/175U2gtBHO9AE3DtvmHoZgO2s45w5DOs_hTJeL82-lhc/edit?usp=sharing)
+[Week 2 Status Report](https://docs.google.com/spreadsheets/d/175U2gtBHO9AE3DtvmHoZgO2s45w5DOs_hTJeL82-lhc/edit?usp=sharing)
+
+[Week 3 Status Report](https://docs.google.com/spreadsheets/d/1GWMwNELldZ6yg9qqmQKqYfWrYmw31kSqwi-SeLZJK-o/edit?usp=sharing)
