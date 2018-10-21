@@ -1,0 +1,5 @@
+The purpose of our product is to create an enjoyable and challenging video game. The design philosophy behind the game is to challenge the player in such a way that they must think strategically, learn the ins and outs of the game mechanics and playable characters, and find solutions to difficult battles through experimentation and trial and error.
+
+The purpose of the Architecture and Design documents on this wiki is to explain both how the game's model classes interact with each other and the sequence of events that occurs during a battle.
+
+With the architecture here described, we have developed a working prototype of our game that runs in the console. The next and admittedly trickiest step is to integrate these model classes with a graphical user interface by using Unity. We will continue testing the prototype to make sure that the eventually finished graphical product fulfills our original goal of being fun and challenging to play.
