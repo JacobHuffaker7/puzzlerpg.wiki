@@ -41,6 +41,8 @@ That's the basic idea! Obviously the specifics regarding gameplay and developmen
 
 [PERT chart](https://www.lucidchart.com/documents/view/54614ee5-24b0-43cf-ad81-5c8261189ff9)
 
+[Architecture and Design: Purpose]
+
 [Architecture and Design: UML Class Diagram](https://www.lucidchart.com/invitations/accept/ce3f987f-8a9d-4b36-9e17-bcee45fa44c1)
 
 [Architecture and Design: UML Sequence Diagram](https://www.lucidchart.com/invitations/accept/c6f0b8fc-1fc5-4b64-b2f4-65b86c3c7b1b)
