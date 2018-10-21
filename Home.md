@@ -41,7 +41,7 @@ That's the basic idea! Obviously the specifics regarding gameplay and developmen
 
 [PERT chart](https://www.lucidchart.com/documents/view/54614ee5-24b0-43cf-ad81-5c8261189ff9)
 
-[Architecture and Design: Purpose]
+[Architecture and Design: Purpose](https://github.com/JacobHuffaker7/puzzlerpg/wiki/Architecture-and-Design:-Purpose)
 
 [Architecture and Design: UML Class Diagram](https://www.lucidchart.com/invitations/accept/ce3f987f-8a9d-4b36-9e17-bcee45fa44c1)
 
