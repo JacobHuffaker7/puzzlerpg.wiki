@@ -47,6 +47,8 @@ That's the basic idea! Obviously the specifics regarding gameplay and developmen
 
 [Architecture and Design: UML Sequence Diagram](https://www.lucidchart.com/invitations/accept/c6f0b8fc-1fc5-4b64-b2f4-65b86c3c7b1b)
 
+[Testing Plan](https://docs.google.com/document/d/1nWOhjvk2MiFx8HCyzwiVNkjRnr2zgishKhjTmFtmTac/edit?usp=sharing)
+
 [Week 1 Status Report](https://docs.google.com/spreadsheets/d/1gaC7904rmgrFhGPKW4ZOCSnMeawKEAF-_Inh9tU7u1Q/edit?usp=sharing)
 
 [Week 2 Status Report](https://docs.google.com/spreadsheets/d/175U2gtBHO9AE3DtvmHoZgO2s45w5DOs_hTJeL82-lhc/edit?usp=sharing)
