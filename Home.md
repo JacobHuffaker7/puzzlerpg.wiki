@@ -60,3 +60,5 @@ That's the basic idea! Obviously the specifics regarding gameplay and developmen
 [Week 5 Status Report](https://docs.google.com/spreadsheets/d/1DIiwiGYguvcEGFtTPU9JYk9FZ9kGBv-DEcPvU2E8vkg/edit?usp=sharing)
 
 [Week 6 Status Report](https://docs.google.com/spreadsheets/d/1a2EGkYAoZLfKN7Js7AqjxchMGy4Le_P_PVc3ZoEJyWc/edit?usp=sharing)
+
+[Week 7 Status Report](https://docs.google.com/spreadsheets/d/1hmVImwZRuS098xfSX06ra8DfpPg_yKziPGPdmw5Z_B4/edit?usp=sharing)
